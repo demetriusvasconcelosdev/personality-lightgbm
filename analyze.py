@@ -32,3 +32,7 @@ prep = make_column_transformer(
 model = make_pipeline(prep, Model(random_state=42, verbosity=-1, n_jobs=2))
 model.fit(train, a)
 pred = model.predict(test)
+print(metrics.classification_report(b, pred, zero_division=0))
+metrics.ConfusionMatrixDisplay.from_predictions(b, pred)
+plt.tight_layout()
+plt.savefig(out / "evaluation.png")

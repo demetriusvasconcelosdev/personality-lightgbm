@@ -23,3 +23,15 @@ Label validation lives in `analysis/domain.py`. The workflow accepts a data sour
 ## Verification
 
 Run `python -m unittest discover -s tests` and `python analyze.py` from the repository root.
+
+<!-- fluxo -->
+## Análise com dados de demonstração
+
+O LightGBM usa 29 atributos para distinguir três rótulos sintéticos. Cada linha da matriz indica como os exemplos de uma classe se distribuíram entre as previsões.
+
+Execute `python analyze.py` sem argumentos para usar a amostra incluída ou gerada pelo projeto. A execução produz `output/evaluation.png` e grava o resumo em `output/summary.csv`.
+
+**1. Matriz de confusão das três classes**
+
+![Matriz de confusão das três classes](docs/fluxo/1.png)
+<!-- /fluxo -->
